@@ -5,11 +5,13 @@
              Title="Shop">
     <VerticalStackLayout>
         <Label 
-            Text="Affären"
+            Text="Shop"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
         <Button
-            Text="Köp vapen"
+            Text="Buy gear"
+            Clicked="OnShopItemsClicked"
+            
         />
         <Button
             Text="Lämna shoppen"

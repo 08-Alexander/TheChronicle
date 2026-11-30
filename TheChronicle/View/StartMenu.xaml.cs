@@ -12,4 +12,5 @@ public partial class StartMenu : ContentPage
     {
         await Navigation.PushAsync(new Village());
     }
+
 }

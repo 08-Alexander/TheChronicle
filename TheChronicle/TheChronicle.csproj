@@ -71,6 +71,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <Compile Update="View\Items.xaml.cs">
+	    <DependentUpon>Items.xaml</DependentUpon>
+	  </Compile>
 	  <Compile Update="View\StartMenu.xaml.cs">
 	    <DependentUpon>StartMenu.xaml</DependentUpon>
 	  </Compile>
@@ -80,6 +83,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
+	  <MauiXaml Update="View\Items.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="View\StartMenu.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

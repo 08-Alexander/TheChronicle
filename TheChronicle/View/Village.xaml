@@ -20,13 +20,13 @@
                 SemanticProperties.HeadingLevel="Level1" />
 
             <Button
-                Text="Byt namn på byn tillfälligt " 
+                Text=" Return to menu " 
                 SemanticProperties.Hint="Counts the number of times you click"
-                Clicked="ChangeNameOnVillageClicked"
+                Clicked="BackToMenuClicked"
                 HorizontalOptions="Fill" />
             
             <Button
-                Text="Gå till affären" 
+                Text="Go to shop" 
                 SemanticProperties.Hint="Counts the number of times you click"
                 Clicked="GoToShopClicked"
                 HorizontalOptions="Fill" />

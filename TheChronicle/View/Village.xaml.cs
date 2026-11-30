@@ -7,9 +7,9 @@
             InitializeComponent();
         }
 
-        private void ChangeNameOnVillageClicked(object? sender, EventArgs e)
+        private async void BackToMenuClicked(object? sender, EventArgs e)
         {
-            MinByLabel.Text = "Göteborg";
+            await Navigation.PushAsync(new StartMenu());
         }
 
         private async void GoToShopClicked(object? sender, EventArgs e)

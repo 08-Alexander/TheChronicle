@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TheChronicle.View.Items"
+             Title="Shop">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to the shop player"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        
+        <Image Source="menu_background.png" />
+        
+        <Button
+            Text="Sword - 15 gold"
+        />
+        
+       
+
+        <Button
+            Text="Axe - 7 gold"
+            />
+        <Button
+            Text="Wood Armor - 5 gold"
+            />
+        <Button
+            Text="Steel Armor - 10 gold"
+            />
+        <Button
+            Text="heal potion - 3 gold"
+            />
+        <Button
+            Text="Lämna shoppen"
+            Clicked="GoToVillageClicked"
+        />
+    </VerticalStackLayout>
+</ContentPage>
