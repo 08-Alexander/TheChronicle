@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TheChronicle.View.Forest"
+             Title="Forest">
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+        <Image Source="forest_backround.png" />
+        <Label 
+            Text="Forest"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Button
+            Text="Gå höger"
+            Clicked="OnShopItemsClicked"
+            
+        />
+        <Button 
+            Text="Gå Vänster"
+            Clicked="OnShopItemsClicked"
+            />
+        
+        <Button
+            Text="Lämna Forest"
+            Clicked="GoToVillageClicked"
+        />
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

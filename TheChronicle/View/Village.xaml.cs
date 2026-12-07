@@ -16,5 +16,9 @@
         {
             await Navigation.PushAsync(new Shop());
         }
+        private async void GoToForestClicked(object? sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new Forest());
+        }
     }
 }

@@ -3,31 +3,40 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="TheChronicle.View.Items"
              Title="Shop">
-    <VerticalStackLayout>
+    <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
         <Label 
             Text="Welcome to the shop player"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
+        <Label
+            x:Name="GoldLabel"
+            Text="Gold: 20"
+            HorizontalOptions="Center"
+/>
         
-        <Image Source="menu_background.png" />
         
-        <Button
+         <Button
             Text="Sword - 15 gold"
+             Clicked="BuySwordClicked"
         />
         
-       
-
         <Button
             Text="Axe - 7 gold"
+            Clicked="BuyAxeClicked"
             />
         <Button
             Text="Wood Armor - 5 gold"
+            Clicked="BuyWoodArmorClicked"
             />
         <Button
             Text="Steel Armor - 10 gold"
+            Clicked="BuySteelArmorClicked"
             />
         <Button
             Text="heal potion - 3 gold"
+            Clicked="BuyPotionClicked"
             />
         <Button
             Text="Lämna shoppen"

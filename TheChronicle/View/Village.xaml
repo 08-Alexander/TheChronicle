@@ -24,6 +24,11 @@
                 SemanticProperties.Hint="Counts the number of times you click"
                 Clicked="BackToMenuClicked"
                 HorizontalOptions="Fill" />
+            <Button
+                Text="Go to Forest" 
+                SemanticProperties.Hint="Counts the number of times you click"
+                Clicked="GoToForestClicked"
+                HorizontalOptions="Fill" />
             
             <Button
                 Text="Go to shop" 
